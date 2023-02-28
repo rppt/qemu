@@ -490,7 +490,7 @@ typedef enum X86Seg {
 #define MSR_IA32_PL2_SSP                0x000006a6
 #define MSR_IA32_PL3_SSP                0x000006a7
 #define MSR_IA32_SSP_TBL                0x000006a8
-#define MSR_KVM_GUEST_SSP               0x4b564d08
+#define MSR_KVM_GUEST_SSP               0x4b564d09
 
 #define XSTATE_FP_BIT                   0
 #define XSTATE_SSE_BIT                  1
